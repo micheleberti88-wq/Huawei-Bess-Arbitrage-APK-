@@ -1,0 +1,28 @@
+{
+  "name": "bess-arbitraggio-webapp",
+  "version": "0.6.5",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "server": "node server/server.js",
+    "local": "concurrently \"npm run server\" \"npm run dev\"",
+    "start": "node server/server.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "recharts": "latest",
+    "lucide-react": "latest",
+    "express": "latest",
+    "cors": "latest",
+    "concurrently": "latest",
+    "dotenv": "latest",
+    "adm-zip": "latest"
+  },
+  "devDependencies": {}
+}

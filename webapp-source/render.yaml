@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: bess-arbitraggio-webapp
+    runtime: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PRICE_CACHE_MINUTES
+        value: 15
+      - key: GME_API_BASE_URL
+        value: https://api.mercatoelettrico.org/request
+      - key: GME_ZONE
+        value: PUN
+      - key: GME_GRANULARITY_TYPE
+        value: PT60
+      - key: GME_FLOW_DATE_OFFSET_DAYS
+        value: 0
+      - key: GME_API_LOGIN
+        sync: false
+      - key: GME_API_PASSWORD
+        sync: false
+      - key: ENTSOE_SECURITY_TOKEN
+        sync: false

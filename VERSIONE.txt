@@ -1,0 +1,4 @@
+BESS Arbitraggio v0.6.5 APK-ready
+Base: v0.6.4 loghi Huawei ufficiali
+Build web: Vite base relativa + app-config per backend remoto + AndroidBridge per export
+Android: WebView wrapper con WebViewAssetLoader
